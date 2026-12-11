@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile/muse-icon.png" alt="Muse" width="140" height="140" />
+<img src="muse-icon.png" alt="Muse" width="140" height="140" />
 
 <h1>Muse</h1>
 <p><b>Music without the noise.</b><br/>A Material 3 YouTube Music client for Android, iOS and desktop.</p>
@@ -22,6 +22,10 @@ Muse is a GPL-3.0 YouTube Music client with YouTube Music playback, Listen Toget
 - **App:** [Muse-Akheeyyy/Muse](https://github.com/Muse-Akheeyyy/Muse) — Android APKs, Android/desktop/iOS sources
 - **Website:** [muse-akheeyyy.pages.dev](https://muse-akheeyyy.pages.dev)
 - **Downloads:** [latest release](https://github.com/Muse-Akheeyyy/Muse/releases/latest) — every build is signed with the same key and updates in place
+
+### Working on Muse
+
+Everything lives in the [Muse repository](https://github.com/Muse-Akheeyyy/Muse). Start with the [agent guide](https://github.com/Muse-Akheeyyy/Muse/blob/main/AGENTS.md), then the [project map](https://github.com/Muse-Akheeyyy/Muse/blob/main/docs/project.md) and the [developer docs](https://github.com/Muse-Akheeyyy/Muse/blob/main/docs/README.md).
 
 ### Releases
 
